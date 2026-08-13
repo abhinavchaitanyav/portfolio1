@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhinav — Developer Dossier</title>
+<meta name="description" content="Full-stack &amp; data science portfolio of Abhinav Chaitanya Vasam, B.Tech CSE (AI &amp; Data Science) student at KL University, Hyderabad.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ================= PRELOADER ================= -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <span class="preloader-mark">BM</span>
+    <div class="preloader-bar"><span id="preloaderFill"></span></div>
+    <span class="preloader-label mono">OPENING CASE FILE…</span>
+  </div>
+</div>
+
+<!-- ================= CUSTOM CURSOR ================= -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ================= SCROLL PROGRESS ================= -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"><span></span></div>
+
+<!-- ================= NAV ================= -->
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand magnetic">
+      <span class="nav-brand-mark">BM</span>
+      <span class="nav-brand-text">CASE&nbsp;FILE / DEV</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" class="nav-link"><span>Profile</span></a>
+      <a href="#skills" class="nav-link"><span>Skills</span></a>
+      <a href="#projects" class="nav-link"><span>Projects</span></a>
+      <a href="#education" class="nav-link"><span>Education</span></a>
+      <a href="#certifications" class="nav-link"><span>Certifications</span></a>
+      <a href="#contact" class="nav-link"><span>Contact</span></a>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="themeToggle" class="icon-btn magnetic" aria-label="Toggle light and dark mode" title="Toggle theme">
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button id="navToggle" class="icon-btn mobile-only" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="hero">
+    <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow mono split-in" data-delay="0">FIELD&nbsp;REPORT&nbsp;·&nbsp;OPEN&nbsp;CASE&nbsp;#001</p>
+        <h1 class="hero-name">
+          <span class="hero-name-line split-in" data-delay="1">Abhinav Chaitanya Vasam<span class="cursor-blink">_</span></span>
+        </h1>
+        <p class="hero-role split-in" data-delay="2">
+          <span id="roleText">Full-Stack Developer</span><span class="role-caret">|</span>
+        </p>
+        <p class="hero-desc split-in" data-delay="3">B.Tech CSE (AI &amp; Data Science) at KL University, Hyderabad — Class of 2029. I build and ship real products end to end: React/Next.js front ends, Node.js back ends, and Python-driven data pipelines, then take them all the way to production.</p>
+
+        <div class="hero-cta split-in" data-delay="4">
+          <a href="#projects" class="btn btn-primary magnetic"><span>View Case Files</span></a>
+          <a href="Abhinav_Resume_v2.docx" class="btn btn-ghost magnetic" download><span>Download Resume ⤓</span></a>
+        </div>
+
+        <div class="hero-links mono split-in" data-delay="5">
+          <a href="https://github.com/" target="_blank" rel="noopener" class="magnetic">GitHub ↗</a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" class="magnetic">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <aside class="dossier-card tilt-card" id="dossierCard" aria-label="Quick profile summary">
+        <div class="dossier-tab">DOSSIER</div>
+        <dl class="dossier-list">
+          <div><dt>Alias</dt><dd>Abhinav Chaitanya Vasam</dd></div>
+          <div><dt>Role</dt><dd>Student Developer</dd></div>
+          <div><dt>Base</dt><dd>Hyderabad, IN</dd></div>
+          <div><dt>Focus</dt><dd>Full-Stack · Data Science</dd></div>
+          <div><dt>Status</dt><dd class="status-live"><span class="pulse-dot"></span>Actively shipping</dd></div>
+          <div><dt>Grad. Year</dt><dd>2029</dd></div>
+        </dl>
+        <div class="dossier-stamp">VERIFIED</div>
+        <div class="tilt-shine" aria-hidden="true"></div>
+      </aside>
+    </div>
+    <div class="hero-scroll-cue mono" aria-hidden="true"><span>SCROLL</span><span class="scroll-line"></span></div>
+  </section>
+
+  <!-- ================= MARQUEE ================= -->
+  <div class="marquee mono" aria-hidden="true">
+    <div class="marquee-track">
+      <span>REACT</span><span>NEXT.JS</span><span>TYPESCRIPT</span><span>NODE.JS</span><span>PYTHON</span>
+      <span>PANDAS</span><span>SCIKIT-LEARN</span><span>JAVA</span><span>C++</span><span>SQL</span>
+      <span>REACT</span><span>NEXT.JS</span><span>TYPESCRIPT</span><span>NODE.JS</span><span>PYTHON</span>
+      <span>PANDAS</span><span>SCIKIT-LEARN</span><span>JAVA</span><span>C++</span><span>SQL</span>
+    </div>
+  </div>
+
+  <!-- ================= STATS ================= -->
+  <section class="stats-strip">
+    <div class="section-inner stats-grid">
+      <div class="stat-card reveal">
+        <span class="stat-number" data-count="6">0</span>
+        <span class="stat-label mono">Projects Shipped</span>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-number" data-count="15">0</span><span class="stat-plus">+</span>
+        <span class="stat-label mono">Technologies</span>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-number" data-count="1">0</span>
+        <span class="stat-label mono">Live Marketplace</span>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-number" data-count="2029">0</span>
+        <span class="stat-label mono">Graduation Year</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">01 / PROFILE</p>
+      <h2 class="section-title reveal">About the case</h2>
+      <div class="about-grid">
+        <p class="about-text reveal">
+          I'm a Computer Science student specializing in AI &amp; Data Science, building my way through college by shipping real, deployed products rather than stopping at coursework. My work spans three lanes that keep intersecting: <strong>full-stack web development</strong>, <strong>applied data science</strong>, and <strong>early-stage entrepreneurial products</strong> — including a live marketplace I've taken from idea to deployment and partner onboarding.
+          <br><br>
+          I care about the last mile: SEO that actually gets indexed, environment variables that don't silently break login flows, and interfaces simple enough that anyone can explain them with confidence. Currently working through a structured self-study plan across Python, Java, C++, SQL, and JavaScript to sharpen placement and interview readiness.
+        </p>
+        <div class="about-facts reveal tilt-card-soft">
+          <div class="fact-row"><span class="fact-label mono">Institution</span><span>KL University, Hyderabad</span></div>
+          <div class="fact-row"><span class="fact-label mono">Program</span><span>B.Tech CSE — AI &amp; Data Science</span></div>
+          <div class="fact-row"><span class="fact-label mono">Graduating</span><span>2029</span></div>
+          <div class="fact-row"><span class="fact-label mono">Based in</span><span>Hyderabad, India</span></div>
+          <div class="fact-row"><span class="fact-label mono">Program (extra)</span><span>Google Student Ambassador — Gemini</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section class="section section-alt" id="skills">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">02 / UTILITY BELT</p>
+      <h2 class="section-title reveal">Skills &amp; tools</h2>
+      <div class="belt-grid">
+
+        <div class="belt-card reveal tilt-card-soft">
+          <h3>Languages</h3>
+          <ul class="chip-list">
+            <li class="chip">Python</li><li class="chip">Java</li><li class="chip">C++</li>
+            <li class="chip">JavaScript</li><li class="chip">TypeScript</li><li class="chip">SQL</li>
+          </ul>
+        </div>
+
+        <div class="belt-card reveal tilt-card-soft">
+          <h3>Frontend</h3>
+          <ul class="chip-list">
+            <li class="chip">React</li><li class="chip">Next.js</li>
+            <li class="chip">HTML / CSS</li><li class="chip">Responsive UI</li>
+          </ul>
+        </div>
+
+        <div class="belt-card reveal tilt-card-soft">
+          <h3>Backend</h3>
+          <ul class="chip-list">
+            <li class="chip">Node.js</li><li class="chip">REST APIs</li>
+            <li class="chip">Env &amp; Auth Config</li>
+          </ul>
+        </div>
+
+        <div class="belt-card reveal tilt-card-soft">
+          <h3>Data Science</h3>
+          <ul class="chip-list">
+            <li class="chip">Pandas</li><li class="chip">scikit-learn</li>
+            <li class="chip">Jupyter</li><li class="chip">Hypothesis Testing</li>
+            <li class="chip">Regression / ML Forecasting</li>
+          </ul>
+        </div>
+
+        <div class="belt-card reveal tilt-card-soft">
+          <h3>Systems &amp; DSA</h3>
+          <ul class="chip-list">
+            <li class="chip">BSTs / AVL Trees</li><li class="chip">Graph Algorithms</li>
+            <li class="chip">Sorting</li><li class="chip">Dynamic Programming</li>
+          </ul>
+        </div>
+
+        <div class="belt-card reveal tilt-card-soft">
+          <h3>Ship &amp; Grow</h3>
+          <ul class="chip-list">
+            <li class="chip">Git / GitHub</li><li class="chip">Render / Vercel / Netlify</li>
+            <li class="chip">SEO &amp; Search Console</li><li class="chip">Product Audits</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">03 / CASE FILES</p>
+      <h2 class="section-title reveal">Projects</h2>
+
+      <div class="filter-bar mono reveal" id="filterBar" role="tablist" aria-label="Filter projects by category">
+        <button class="filter-tab is-active" data-filter="all">ALL</button>
+        <button class="filter-tab" data-filter="fullstack">FULL-STACK</button>
+        <button class="filter-tab" data-filter="data">DATA SCIENCE</button>
+        <button class="filter-tab" data-filter="client">CLIENT WORK</button>
+        <button class="filter-tab" data-filter="algorithms">ALGORITHMS</button>
+        <span class="filter-indicator" id="filterIndicator" aria-hidden="true"></span>
+      </div>
+
+      <div class="case-grid" id="caseGrid">
+
+        <article class="case-card tilt-card-soft reveal" data-tags="fullstack">
+          <div class="case-head">
+            <span class="case-number mono">FILE 01</span>
+            <span class="stamp stamp-live">LIVE</span>
+          </div>
+          <h3>VenueFast</h3>
+          <p class="case-sub mono">venuefast.in</p>
+          <p class="case-desc">An Indian venue and event discovery/booking marketplace built for Hyderabad and beyond. Took it from concept through a 25-issue UI/UX audit, full SEO setup with Google Search Console, deployment on Render, and pitch material for onboarding venue partners.</p>
+          <ul class="tag-list">
+            <li>Full-Stack</li><li>Product</li><li>SEO</li><li>Deployment</li>
+          </ul>
+          <div class="case-links">
+            <a href="https://venuefast.in" target="_blank" rel="noopener" class="case-link magnetic">Live Site ↗</a>
+            <a href="https://github.com/" target="_blank" rel="noopener" class="case-link magnetic">Repo ↗</a>
+          </div>
+        </article>
+
+        <article class="case-card tilt-card-soft reveal" data-tags="fullstack">
+          <div class="case-head">
+            <span class="case-number mono">FILE 02</span>
+            <span class="stamp stamp-shipped">SHIPPED</span>
+          </div>
+          <h3>Steward</h3>
+          <p class="case-sub mono">Menu · Admin · Backend</p>
+          <p class="case-desc">A three-part full-stack hotel restaurant management system split across dedicated Menu, Admin, and Backend repositories. Underwent a deep architectural audit that surfaced and resolved a silent 404 routing bug, a font-persistence bug, and a critical env-variable misconfiguration causing login redirect loops.</p>
+          <ul class="tag-list">
+            <li>Full-Stack</li><li>Systems Design</li><li>Debugging</li>
+          </ul>
+          <div class="case-links">
+            <a href="https://github.com/" target="_blank" rel="noopener" class="case-link magnetic">Repo ↗</a>
+          </div>
+        </article>
+
+        <article class="case-card tilt-card-soft reveal" data-tags="client fullstack">
+          <div class="case-head">
+            <span class="case-number mono">FILE 03</span>
+            <span class="stamp stamp-live">LIVE</span>
+          </div>
+          <h3>Da' Aroma The Rooftop</h3>
+          <p class="case-sub mono">Client Site · Hyderabad</p>
+          <p class="case-desc">A client website for a rooftop banquet hall, built under a strict zero-cost constraint. Handled SEO, WhatsApp URL-encoding fixes, mobile navigation bugs, and domain selection advice — working around exhausted platform credits by hand-crafting build prompts instead of paid manual edits.</p>
+          <ul class="tag-list">
+            <li>Client Work</li><li>SEO</li><li>Zero-Budget Build</li>
+          </ul>
+          <div class="case-links">
+            <a href="#" target="_blank" rel="noopener" class="case-link magnetic">Live Site ↗</a>
+          </div>
+        </article>
+
+        <article class="case-card tilt-card-soft reveal" data-tags="fullstack">
+          <div class="case-head">
+            <span class="case-number mono">FILE 04</span>
+            <span class="stamp stamp-shipped">SHIPPED</span>
+          </div>
+          <h3>SpendSmart</h3>
+          <p class="case-sub mono">TypeScript · Web App</p>
+          <p class="case-desc">A personal expense tracker built in TypeScript with native INR formatting, designed for everyday use rather than as a toy demo.</p>
+          <ul class="tag-list">
+            <li>TypeScript</li><li>Frontend</li>
+          </ul>
+          <div class="case-links">
+            <a href="https://github.com/" target="_blank" rel="noopener" class="case-link magnetic">Repo ↗</a>
+          </div>
+        </article>
+
+        <article class="case-card tilt-card-soft reveal" data-tags="data">
+          <div class="case-head">
+            <span class="case-number mono">FILE 05</span>
+            <span class="stamp stamp-shipped">SHIPPED</span>
+          </div>
+          <h3>Weather Data Analysis — Capstone</h3>
+          <p class="case-sub mono">Python · Jupyter</p>
+          <p class="case-desc">A six-module capstone built on the Kaggle Weather History dataset, covering data preprocessing, descriptive statistics, hypothesis testing, regression, and an ML-based forecasting model.</p>
+          <ul class="tag-list">
+            <li>Data Science</li><li>Python</li><li>ML</li>
+          </ul>
+          <div class="case-links">
+            <a href="https://github.com/" target="_blank" rel="noopener" class="case-link magnetic">Repo ↗</a>
+          </div>
+        </article>
+
+        <article class="case-card tilt-card-soft reveal" data-tags="algorithms">
+          <div class="case-head">
+            <span class="case-number mono">FILE 06</span>
+            <span class="stamp stamp-shipped">SHIPPED</span>
+          </div>
+          <h3>Smart Farming &amp; Irrigation Optimization</h3>
+          <p class="case-sub mono">Java · DSA Coursework</p>
+          <p class="case-desc">A Data Structures &amp; Algorithms course project modeling irrigation optimization using BSTs, AVL trees, graph algorithms, sorting, and dynamic programming.</p>
+          <ul class="tag-list">
+            <li>Java</li><li>DSA</li><li>Algorithms</li>
+          </ul>
+          <div class="case-links">
+            <a href="https://github.com/" target="_blank" rel="noopener" class="case-link magnetic">Repo ↗</a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="case-empty mono" id="caseEmpty" hidden>No files match that filter — try another tab.</p>
+    </div>
+  </section>
+
+  <!-- ================= GITHUB ACTIVITY ================= -->
+  <section class="section section-alt" id="github">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">04 / LIVE FEED</p>
+      <h2 class="section-title reveal">Latest from GitHub</h2>
+      <p class="section-note reveal">Pulled live from the GitHub API — set <code>GITHUB_USERNAME</code> in <code>js/script.js</code> to your handle.</p>
+      <div class="gh-grid" id="ghGrid">
+        <p class="mono gh-status" id="ghStatus">Connecting to GitHub…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section class="section" id="education">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">05 / RECORD</p>
+      <h2 class="section-title reveal">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker mono">2029</div>
+          <div class="timeline-body">
+            <h3>B.Tech, Computer Science &amp; Engineering (AI &amp; Data Science)</h3>
+            <p class="case-sub mono">KL University, Hyderabad</p>
+            <p>Expected graduation 2029. Coursework and independent projects spanning full-stack development, data structures &amp; algorithms, and applied machine learning, alongside a self-directed six-month language study track (Python → Java → C++ → SQL → JavaScript).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CERTIFICATIONS ================= -->
+  <section class="section section-alt" id="certifications">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">06 / CREDENTIALS</p>
+      <h2 class="section-title reveal">Certifications &amp; achievements</h2>
+      <div class="cert-grid">
+        <div class="cert-card reveal tilt-card-soft">
+          <h3>Google Student Ambassador Program</h3>
+          <p class="case-sub mono">Google · Campus Program</p>
+          <p>Selected to represent and promote Google Gemini on campus as part of the Student Ambassador program.</p>
+        </div>
+        <!-- Add real certificates below. Duplicate this block for each one. -->
+        <div class="cert-card cert-placeholder reveal tilt-card-soft">
+          <h3>Add your certification</h3>
+          <p class="case-sub mono">Issuer · Year</p>
+          <p>Duplicate this card in <code>index.html</code> and swap in a real certificate name, issuer, year, and link.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section" id="contact">
+    <div class="section-inner contact-inner">
+      <p class="eyebrow mono reveal">07 / GET IN TOUCH</p>
+      <h2 class="section-title reveal">Open a line</h2>
+      <p class="section-note reveal">Have a project, a role, or just want to talk shop? Send a message — I read every one.</p>
+
+      <form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/yourFormId" method="POST">
+        <div class="form-row floating">
+          <input type="text" id="name" name="name" required autocomplete="name" placeholder=" ">
+          <label for="name">Name</label>
+          <span class="form-underline"></span>
+        </div>
+        <div class="form-row floating">
+          <input type="email" id="email" name="email" required autocomplete="email" placeholder=" ">
+          <label for="email">Email</label>
+          <span class="form-underline"></span>
+        </div>
+        <div class="form-row floating">
+          <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+          <label for="message">Message</label>
+          <span class="form-underline"></span>
+        </div>
+        <button type="submit" class="btn btn-primary magnetic"><span>Send message</span></button>
+        <p class="form-status mono" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-alt mono">
+        <a href="mailto:abhinavchaitanyav@gmail.com" class="magnetic">abhinavchaitanyav@gmail.com</a>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="magnetic">GitHub ↗</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" class="magnetic">LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer mono">
+  <p>© <span id="year"></span> Abhinav Chaitanya Vasam — built &amp; deployed from scratch. Case closed, next one open.</p>
+  <a href="#top" class="back-to-top magnetic">Back to top ↑</a>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
